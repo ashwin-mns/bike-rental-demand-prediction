@@ -1,0 +1,168 @@
+{
+  "model_name": "Hist Gradient Boosting",
+  "selected_parameters": {},
+  "training_rows": 13891,
+  "test_rows": 3488,
+  "raw_rows": 17379,
+  "cleaned_rows": 17379,
+  "date_min": "2011-01-01",
+  "date_max": "2012-12-31",
+  "train_end": "2012-08-06",
+  "test_start": "2012-08-07",
+  "missing_cells": 48,
+  "missing_by_column": {
+    "instant": 0,
+    "dteday": 0,
+    "season": 6,
+    "yr": 1,
+    "mnth": 1,
+    "hr": 0,
+    "holiday": 1,
+    "weekday": 0,
+    "workingday": 5,
+    "weathersit": 4,
+    "temp": 11,
+    "atemp": 6,
+    "hum": 6,
+    "windspeed": 5,
+    "casual": 1,
+    "registered": 1,
+    "cnt": 0
+  },
+  "duplicate_rows": 0,
+  "invalid_rows": 0,
+  "metrics": {
+    "CV RMSE": 81.30620728271855,
+    "MAE": 40.661281389022854,
+    "MSE": 3911.5659979620673,
+    "RMSE": 62.54251352449842,
+    "R2": 0.9195433351813015
+  },
+  "comparison": [
+    {
+      "Model": "Hist Gradient Boosting",
+      "CV RMSE": 81.306207,
+      "MAE": 40.661281,
+      "MSE": 3911.565998,
+      "RMSE": 62.542514,
+      "R2": 0.919543,
+      "Fit seconds": 2.947398,
+      "Selected": true
+    },
+    {
+      "Model": "Extra Trees",
+      "CV RMSE": 84.856302,
+      "MAE": 48.624723,
+      "MSE": 5401.593221,
+      "RMSE": 73.495532,
+      "R2": 0.888895,
+      "Fit seconds": 2.534012,
+      "Selected": false
+    },
+    {
+      "Model": "Random Forest",
+      "CV RMSE": 85.141604,
+      "MAE": 52.27703,
+      "MSE": 6127.509828,
+      "RMSE": 78.278412,
+      "R2": 0.873964,
+      "Fit seconds": 2.160381,
+      "Selected": false
+    },
+    {
+      "Model": "Decision Tree",
+      "CV RMSE": 93.182233,
+      "MAE": 57.725525,
+      "MSE": 7947.399351,
+      "RMSE": 89.148188,
+      "R2": 0.836531,
+      "Fit seconds": 0.195522,
+      "Selected": false
+    },
+    {
+      "Model": "Ridge Regression",
+      "CV RMSE": 113.876603,
+      "MAE": 97.893846,
+      "MSE": 18238.754172,
+      "RMSE": 135.050932,
+      "R2": 0.624849,
+      "Fit seconds": 0.142814,
+      "Selected": false
+    }
+  ],
+  "hourly_mean": {
+    "0": 50.06206896551724,
+    "1": 30.85837651122625,
+    "2": 21.521052631578947,
+    "3": 11.127927927927928,
+    "4": 5.7594936708860756,
+    "5": 17.66958041958042,
+    "6": 69.61551724137931,
+    "7": 193.18384879725085,
+    "8": 327.159793814433,
+    "9": 201.28006872852234,
+    "10": 159.10481099656357,
+    "11": 189.68556701030928,
+    "12": 229.70497427101202,
+    "13": 231.37907375643223,
+    "14": 219.98970840480274,
+    "15": 228.40308747855917,
+    "16": 283.9075342465753,
+    "17": 425.0308219178082,
+    "18": 395.48625429553266,
+    "19": 291.74570446735396,
+    "20": 212.90549828178695,
+    "21": 163.43986254295532,
+    "22": 124.8213058419244,
+    "23": 82.15292096219932
+  },
+  "weather_mean": {
+    "Clear": 190.4402855906534,
+    "Mist": 158.0615606936416,
+    "Light Snow": 99.97713801862828,
+    "Heavy Rain": 74.33333333333333
+  },
+  "season_mean": {
+    "fall": 216.81591448931115,
+    "summer": 208.34406894987526,
+    "winter": 152.82895970009372,
+    "spring": 113.3052340211374
+  },
+  "top_features": [
+    {
+      "Feature": "hr",
+      "RMSE increase": 204.4316,
+      "Std": 3.2304
+    },
+    {
+      "Feature": "workingday",
+      "RMSE increase": 45.8778,
+      "Std": 0.3359
+    },
+    {
+      "Feature": "atemp",
+      "RMSE increase": 34.9801,
+      "Std": 0.6923
+    },
+    {
+      "Feature": "dteday",
+      "RMSE increase": 23.5267,
+      "Std": 0.5084
+    },
+    {
+      "Feature": "hum",
+      "RMSE increase": 11.9832,
+      "Std": 0.3827
+    }
+  ],
+  "outlier_counts": {
+    "temp": 0,
+    "atemp": 0,
+    "hum": 0,
+    "windspeed": 91
+  },
+  "mean_residual": 11.4896085311224,
+  "peak_error_hour": 8,
+  "peak_error_mae": 87.76103156651352,
+  "sklearn_version": "1.8.0"
+}
